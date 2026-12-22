@@ -8,9 +8,12 @@ The formula installs a release tag of oUpdate and an `oupdate` command. Homebrew
 
 ```sh
 brew tap akasecurity/oupdate
+brew trust --formula akasecurity/oupdate/oupdate
 brew install oupdate
 oupdate setup
 ```
+
+Newer Homebrew asks you to trust a tap's formula before it loads it. Older versions have no `brew trust`: skip that step there.
 
 `oupdate setup` runs once, to choose a reviewer model and store its key. See the [oUpdate README](https://github.com/akasecurity/oupdate#readme) for the rest.
 
@@ -27,8 +30,11 @@ brew upgrade oupdate
 
 ```sh
 brew uninstall oupdate
+brew untrust --formula akasecurity/oupdate/oupdate
 brew untap akasecurity/oupdate
 ```
+
+Skip `brew untrust` on a Homebrew that has no `brew trust`.
 
 This removes the command and the installed source tree. It does not remove your oUpdate configuration, state or logs, which live where you put them (by default under `~/.config/oupdate` and `~/.local/state/oupdate`).
 
