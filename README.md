@@ -51,7 +51,7 @@ oupdate host --launchd-plist --label org.example.oupdate-apply --user USER --at 
   > org.example.oupdate-apply.plist
 ```
 
-`--label`, `--user` and `--at` are required. `--stdout` is optional only when your config sets `apply.logFile` (the default sits beside it); with no `apply.logFile` the command stops and asks for `--stdout FILE`. `--home DIR` is needed when `--user` is not the user running the command.
+`--label`, `--user` and `--at` are required. `--stdout` can be left out only when you pass `--config FILE` and that file sets `apply.logFile` in a folder whose name has no `{date}` (the default sits beside it); otherwise the command stops and asks for `--stdout FILE`. `--home DIR` is needed when `--user` is not the user running the command.
 
 On Intel, replace `/opt/homebrew` with `/usr/local`. `oupdate` refuses an `--app` inside a versioned `Cellar` keg and a `bun` inside one. See [Schedule it](https://github.com/akasecurity/oupdate#schedule-it) for installing the plist as root.
 
