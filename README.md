@@ -30,7 +30,7 @@ brew uninstall oupdate
 brew untap akasecurity/oupdate
 ```
 
-This removes the command and the installed source tree. It does not remove your oUpdate configuration, state or logs, which live where you put them (by default under `~/.config/oupdate` and `~/.oupdate`).
+This removes the command and the installed source tree. It does not remove your oUpdate configuration, state or logs, which live where you put them (by default under `~/.config/oupdate` and `~/.local/state/oupdate`).
 
 ## Scheduling the nightly job
 
