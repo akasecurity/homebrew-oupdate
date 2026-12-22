@@ -9,8 +9,8 @@
 class Oupdate < Formula
   desc "Reviews package updates before they land and applies Homebrew and npm updates"
   homepage "https://github.com/akasecurity/oupdate"
-  url "https://github.com/akasecurity/oupdate/archive/refs/tags/v0.2.34.tar.gz"
-  sha256 "8cb5495525c4aba68bf34dcd812382cd76bfe627df3a5e808f1d0707f42fa570"
+  url "https://github.com/akasecurity/oupdate/archive/refs/tags/v0.2.36.tar.gz"
+  sha256 "f74afed34c4ee8d6f9d24feca65abf4694ab573a6911fe36b2bdc50ecd4411ac"
   license "MIT"
 
   depends_on "bun"
