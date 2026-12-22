@@ -47,8 +47,11 @@ On Apple silicon:
 ```sh
 oupdate host --launchd-plist --label org.example.oupdate-apply --user USER --at 03:30 \
   --bun /opt/homebrew/bin/bun --app /opt/homebrew/opt/oupdate/libexec \
+  --stdout /var/log/org.example.oupdate-apply.log \
   > org.example.oupdate-apply.plist
 ```
+
+`--label`, `--user` and `--at` are required. `--stdout` is optional only when your config sets `apply.logFile` (the default sits beside it); with no `apply.logFile` the command stops and asks for `--stdout FILE`. `--home DIR` is needed when `--user` is not the user running the command.
 
 On Intel, replace `/opt/homebrew` with `/usr/local`. `oupdate` refuses an `--app` inside a versioned `Cellar` keg and a `bun` inside one. See [Schedule it](https://github.com/akasecurity/oupdate#schedule-it) for installing the plist as root.
 
